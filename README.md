@@ -337,3 +337,8 @@ Credit Cards from Any Twitter Account](https://www.secgeek.net/twitter-vulnerabi
 - [SAML Bible](https://blog.netspi.com/attacking-sso-common-saml-vulnerabilities-ways-find/)
 - [Bypassing Google’s authentication to access their Internal Admin panels — Vishnu Prasad P G](https://medium.com/bugbountywriteup/bypassing-googles-fix-to-access-their-internal-admin-panels-12acd3d821e3)
 - [Smart Contract Vulnerabilities](http://www.dasp.co/)
+
+
+## Recent disclosures & writeups (2024–2026)
+
+See [recent-writeups-2024-2026.md](recent-writeups-2024-2026.md) — top-bounty HackerOne disclosures and curated writeups from my [h1-disclosed-kg](https://huggingface.co/datasets/Vasu911/h1-disclosed-kg) dataset.
